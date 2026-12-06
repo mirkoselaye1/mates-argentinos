@@ -1,16 +1,29 @@
-# React + Vite
+# Mates Argentinos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Tienda online (e-commerce) de mates argentinos, desarrollada con React como proyecto final del curso de React JS. Esta es la estructura base del proyecto, que se irá ampliando con productos, rutas, carrito de compras, checkout y conexión con Firebase.
 
-Currently, two official plugins are available:
+## Tecnologías utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19
+- Vite
+- JavaScript
+- Node.js
+- Git y GitHub
 
-## React Compiler
+## Cómo ejecutar el proyecto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Descargar o clonar este repositorio.
+2. Abrir una terminal dentro de la carpeta del proyecto.
+3. Instalar las dependencias:
 
-## Expanding the ESLint configuration
+```
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+4. Iniciar la aplicación:
+
+```
+npm run dev
+```
+
+5. Abrir en el navegador la dirección que aparece en la terminal (normalmente http://localhost:5173).
