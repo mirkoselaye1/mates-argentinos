@@ -27,3 +27,11 @@ npm run dev
 ```
 
 5. Abrir en el navegador la dirección que aparece en la terminal (normalmente http://localhost:5173).
+
+## Componentes
+
+Todos los componentes viven en `src/components`:
+
+- **Navbar**: barra de navegación con el nombre de la tienda, las categorías de productos (Mates, Bombillas, Yerbas y Termos) y el CartWidget.
+- **CartWidget**: ícono de carrito con un número que representa la cantidad de productos (por ahora fijo).
+- **ItemListContainer**: contenedor de la sección principal. Recibe un mensaje de bienvenida mediante la prop `greeting` y lo muestra en pantalla.
