@@ -2,3 +2,42 @@ body {
   margin: 0;
   font-family: sans-serif;
 }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  background-color: #2e5339;
+  color: white;
+}
+
+.navbar-brand {
+  margin: 16px 0;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-links a:hover {
+  text-decoration: underline;
+}
+
+.cart-widget {
+  font-size: 18px;
+}
+
+.item-list-container {
+  padding: 40px 24px;
+  text-align: center;
+}
