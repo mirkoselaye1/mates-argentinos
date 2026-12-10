@@ -1,6 +1,12 @@
+import Navbar from "./components/Navbar"
+import ItemListContainer from "./components/ItemListContainer"
+
 function App() {
   return (
-    <h1>Mates Argentinos</h1>
+    <>
+      <Navbar />
+      <ItemListContainer greeting="¡Bienvenidos a Mates Argentinos!" />
+    </>
   )
 }
 
