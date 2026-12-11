@@ -44,3 +44,13 @@ Los productos no están escritos a mano en los componentes: se obtienen de forma
 - **ItemListContainer**: guarda los productos en el estado `items` (`useState`) y los pide con `useEffect` y `async/await` una sola vez, cuando el componente se monta. Mientras espera muestra "Cargando productos...".
 - **ItemList**: recibe los productos por props y los recorre con `.map()`, usando el `id` de cada producto como `key`.
 - **Item**: muestra la tarjeta de un producto (imagen, nombre, descripción, precio y stock).
+
+## Detalle de producto
+
+Se agregó la vista de detalle de un producto, con la misma separación de responsabilidades que el listado.
+
+- **getProductById** (`src/services/getProductById.js`): recibe un `productId`, devuelve una Promise y, con `setTimeout`, simula una demora. Busca el producto por su `id` en el array de productos y lo resuelve; si no existe, rechaza la promesa con un error.
+- **ItemDetailContainer**: ejecuta `getProductById` dentro de un `useEffect`, guarda el producto en un estado y se lo pasa a `ItemDetail` por props. Por ahora busca siempre el producto con `id` 1; más adelante el id vendrá de la URL con React Router.
+- **ItemDetail**: componente de presentación. Muestra imagen, categoría, nombre, descripción completa, precio y stock del producto.
+- **ItemCount**: contador reutilizable que recibe el `stock` por props. No permite superar el stock ni bajar de cero.
+- **Item**: la tarjeta del listado ahora muestra solo el resumen (imagen, nombre, categoría y precio).
