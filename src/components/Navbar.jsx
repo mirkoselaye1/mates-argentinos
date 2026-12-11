@@ -1,14 +1,17 @@
+import { Link, NavLink } from "react-router-dom"
 import CartWidget from "./CartWidget"
 
 function Navbar() {
   return (
     <nav className="navbar">
-      <h2 className="navbar-brand">🧉 Mates Argentinos</h2>
+      <Link to="/" className="navbar-brand">
+        🧉 Mates Argentinos
+      </Link>
       <ul className="navbar-links">
-        <li><a href="#">Mates</a></li>
-        <li><a href="#">Bombillas</a></li>
-        <li><a href="#">Yerbas</a></li>
-        <li><a href="#">Termos</a></li>
+        <li><NavLink to="/category/mates">Mates</NavLink></li>
+        <li><NavLink to="/category/bombillas">Bombillas</NavLink></li>
+        <li><NavLink to="/category/yerbas">Yerbas</NavLink></li>
+        <li><NavLink to="/category/termos">Termos</NavLink></li>
       </ul>
       <CartWidget />
     </nav>
