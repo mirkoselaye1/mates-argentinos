@@ -54,3 +54,21 @@ Se agregó la vista de detalle de un producto, con la misma separación de respo
 - **ItemDetail**: componente de presentación. Muestra imagen, categoría, nombre, descripción completa, precio y stock del producto.
 - **ItemCount**: contador reutilizable que recibe el `stock` por props. No permite superar el stock ni bajar de cero.
 - **Item**: la tarjeta del listado ahora muestra solo el resumen (imagen, nombre, categoría y precio).
+
+## Navegación con React Router
+
+Se agregó `react-router-dom` (instalado con `npm install react-router-dom`) para navegar entre páginas sin recargar el navegador.
+
+| Ruta | Qué muestra |
+| --- | --- |
+| `/` | Todos los productos (ItemListContainer) |
+| `/category/:categoryId` | Productos filtrados por categoría: mates, bombillas, yerbas o termos (ItemListContainer) |
+| `/item/:id` | Detalle de un producto (ItemDetailContainer) |
+| `*` | Página 404 (NotFound) |
+
+- **BrowserRouter** envuelve la aplicación en `App.jsx`.
+- **Layout** es la ruta padre: muestra el `Navbar` y el `Footer` en todas las páginas y usa `<Outlet />` para dibujar la página que corresponda (rutas anidadas).
+- **ItemListContainer** lee la categoría con `useParams` y filtra los productos. Su `useEffect` depende de `categoryId`, así que el listado se actualiza solo cuando cambia la URL.
+- **ItemDetailContainer** lee el `id` con `useParams`, lo convierte a número y busca el producto con `getProductById`. Si no existe, muestra "Producto no encontrado".
+- **Item** tiene un `Link` a `/item/:id`, y el **Navbar** usa `Link` y `NavLink` para navegar sin recargar la página.
+- **NotFound** se muestra para cualquier URL que no exista.
