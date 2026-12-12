@@ -206,3 +206,134 @@ body {
   margin: 0;
   color: #2e5339;
 }
+/* ---------- Carrito ---------- */
+
+.cart-widget {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -14px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border-radius: 10px;
+  background-color: #e8b04b;
+  color: #2e5339;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.item-count button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.item-count-empty {
+  color: #a33;
+  font-weight: bold;
+}
+
+.add-button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: #2e5339;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #3d6e4c;
+}
+
+.item-detail-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.item-link.secondary {
+  background-color: white;
+  color: #2e5339;
+  border: 1px solid #2e5339;
+}
+
+.cart {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+.cart-empty {
+  text-align: center;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-table th {
+  background-color: #f2f5f3;
+}
+
+.remove-button {
+  padding: 6px 12px;
+  border: 1px solid #a33;
+  border-radius: 4px;
+  background-color: white;
+  color: #a33;
+  cursor: pointer;
+}
+
+.remove-button:hover {
+  background-color: #a33;
+  color: white;
+}
+
+.cart-total {
+  text-align: right;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2e5339;
+}
+
+.cart-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cart-actions .add-button {
+  margin-top: 0;
+}
+
+.clear-button {
+  padding: 10px 20px;
+  border: 1px solid #777;
+  border-radius: 4px;
+  background-color: white;
+  color: #555;
+  font-size: 15px;
+  cursor: pointer;
+}
