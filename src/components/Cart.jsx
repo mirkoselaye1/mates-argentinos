@@ -51,12 +51,9 @@ function Cart() {
 
       <div className="cart-actions">
         <button className="clear-button" onClick={clear}>Vaciar carrito</button>
-        <button
-          className="add-button"
-          onClick={() => alert("El checkout llega en la próxima entrega 😉")}
-        >
+        <Link to="/checkout" className="add-button">
           Finalizar compra
-        </button>
+        </Link>
       </div>
     </main>
   )

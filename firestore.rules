@@ -1,0 +1,21 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Catálogo: cualquiera puede leerlo, nadie puede modificarlo desde la app
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Órdenes: solo un usuario autenticado puede crear una orden a su nombre
+    match /orders/{orderId} {
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid;
+      allow read: if request.auth != null
+                  && resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+  }
+}

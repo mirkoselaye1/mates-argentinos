@@ -337,3 +337,153 @@ body {
   font-size: 15px;
   cursor: pointer;
 }
+
+/* ---------- Usuario en el Navbar ---------- */
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.navbar-login {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-login:hover {
+  text-decoration: underline;
+}
+
+.logout-button {
+  padding: 6px 12px;
+  border: 1px solid white;
+  border-radius: 4px;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: white;
+  color: #2e5339;
+}
+
+/* ---------- Formularios (login, registro, checkout) ---------- */
+
+.form-page {
+  max-width: 400px;
+  margin: 48px auto;
+  padding: 0 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  font-family: inherit;
+  font-weight: normal;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: 2px solid #2e5339;
+  border-color: transparent;
+}
+
+.form .add-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.field-error {
+  color: #a33;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.error-message {
+  padding: 12px;
+  border-radius: 4px;
+  background-color: #fbeaea;
+  color: #a33;
+  text-align: center;
+}
+
+.form-switch {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.form-switch a {
+  color: #2e5339;
+  font-weight: bold;
+}
+
+/* ---------- Checkout ---------- */
+
+.checkout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 48px;
+}
+
+.checkout h1 {
+  grid-column: 1 / -1;
+}
+
+.checkout-summary ul {
+  list-style: none;
+  padding: 0;
+}
+
+.checkout-summary li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.checkout-user {
+  color: #555;
+  margin: 0;
+}
+
+.order-id {
+  font-size: 18px;
+}
+
+a.add-button {
+  display: inline-block;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .checkout {
+    grid-template-columns: 1fr;
+  }
+}
