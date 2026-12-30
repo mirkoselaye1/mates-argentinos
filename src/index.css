@@ -487,3 +487,18 @@ a.add-button {
     grid-template-columns: 1fr;
   }
 }
+
+header, nav, nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+header div, nav div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 100%;
+}
